@@ -14,6 +14,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
+      - name: Install system dependencies (Linux)
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libx11-dev libxtst-dev libevdev-dev libudev-dev pkg-config
+
       - name: Setup Rust
         uses: dtolnay/rust-toolchain@stable
 
