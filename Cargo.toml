@@ -9,7 +9,7 @@ license-file  = "LICENSE"
 name          = "global-mousemove"
 readme        = "README.md"
 repository    = "https://github.com/deskulpt-apps/global-mousemove"
-version       = "0.1.0"
+version       = "0.1.1"
 
 [dependencies]
 thiserror = "2"

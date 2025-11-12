@@ -14,7 +14,7 @@ Add the following to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-global-mousemove = "0.1.0"
+global-mousemove = "0.1.1"
 ```
 
 ## Usage
