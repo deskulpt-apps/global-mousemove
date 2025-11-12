@@ -3,7 +3,8 @@
 [![license](https://img.shields.io/badge/License-MIT-blue.svg?style=flat)](https://github.com/deskulpt-apps/global-mousemove/tree/main/LICENSE)
 [![crates.io](https://img.shields.io/crates/v/global-mousemove.svg?color=blue&style=flat)](https://crates.io/crates/global-mousemove)
 [![crates.io](https://img.shields.io/crates/dr/global-mousemove?color=blue&style=flat)](https://crates.io/crates/global-mousemove)
-[![docs.rs](https://img.shields.io/docsrs/global-mousemove?color=blue&style=flat-square)](https://docs.rs/global-mousemove)
+[![docs.rs](https://img.shields.io/docsrs/global-mousemove?color=blue&style=flat)](https://docs.rs/global-mousemove)
+[![ci](https://img.shields.io/github/actions/workflow/status/deskulpt-apps/global-mousemove/ci.yaml?label=ci&logo=github)](https://github.com/deskulpt-apps/global-mousemove/actions/workflows/ci.yaml)
 
 A minimal library to listen for global mousemove events. Supports Linux (X11), macOS, and Windows.
 
@@ -34,7 +35,7 @@ Feel free to open issues to report bugs or request features and improvements. Pu
 
 ## License
 
-Copyright (c) 2025 The Deskulpt Development Team; this project is released under the [MIT License](https://github.com/Charlie/deskulpt-apps/global-mousemove/tree/main/LICENSE).
+Copyright (c) 2025 The Deskulpt Development Team; this project is released under the [MIT License](https://github.com/deskulpt-apps/global-mousemove/tree/main/LICENSE).
 
 ## Attribution
 
